@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0252/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0252/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖觀自在菩薩功德讚
+  identifiers:
+    krp: KR6j0252
+    cbeta: T20n1053
+    cbeta_old_id: T20n1053
+    authorityid: CA0002968
+    json_key: T1053
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1053.xml
+    old_id: T20n1053
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0252_000-T.yaml, hash: 'sha256:bc60bf645f122e1fe9a889cf36edfe309d5246d2a29c8d2508e46794cb27acb7'}
+  - {seq: 1, filename: KR6j0252_001-T.yaml, hash: 'sha256:94959c570fa5c6d27fbaa090f2485dda527410a9dddc552ad120ef79012204a0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0252_000-T.markers.yaml, hash: 'sha256:866226c9d0990bf4338e82da2538bfaca768aa303ccf6ff45ec50f7ec600fc27'}
+  - {seq: 1, role: markers, filename: assets/KR6j0252_001-T.markers.yaml, hash: 'sha256:7875c880c4756ce131608b69a888d136f0170921e4a9a70b51ef1caffa61cf59'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0252_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1317
+  label: 聖觀自在菩薩功德讚
+  type: juan
+  level: 1
+hash: sha256:96a4cad0d09b29fa2405e18a0210cb0ec65ecef94d23ca30fbc8db4e3be95f77

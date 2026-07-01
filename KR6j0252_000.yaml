@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0252/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖觀自在菩薩功德讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1053.xml
+    old_id: T20n1053
+hash: sha256:bc60bf645f122e1fe9a889cf36edfe309d5246d2a29c8d2508e46794cb27acb7
