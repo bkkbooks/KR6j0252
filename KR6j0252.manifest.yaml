@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0252_000.yaml, hash: 'sha256:bc60bf645f122e1fe9a889cf36edfe309d5246d2a29c8d2508e46794cb27acb7'}
-  - {seq: 1, filename: KR6j0252_001.yaml, hash: 'sha256:d7e17a863cf7ca6f5b8064ccd56312b7d40fef3b3da811acb33a844c14b56330'}
+  - {seq: 1, filename: KR6j0252_001.yaml, hash: 'sha256:94959c570fa5c6d27fbaa090f2485dda527410a9dddc552ad120ef79012204a0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0252_001.markers.yaml, hash: 'sha256:cd27341cb86da230072e8c6ab5ce96529824aa037b00b21238906aa37e5c1b56'}
+  - {seq: 0, role: markers, filename: assets/KR6j0252_000.markers.yaml, hash: 'sha256:af73d7d071ba79e953c56bcdb36ca8e281e0aa2782b80b82d1edccfaad75e1d5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0252_001.markers.yaml, hash: 'sha256:6c613878e997f732d1b90c530897fa1525b6a3ab11c9379bbca3810a024f47e2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 聖觀自在菩薩功德讚
   type: juan
   level: 1
-hash: sha256:5bc0d8b03fcf9dd1e427ded6e3f3e4ba2174caa3d62b0acba27a8f4c9622b7a5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d34e67c1760d4d81d3ad4c44cd46b1e05787bc292ca98318154cc400afba3964
