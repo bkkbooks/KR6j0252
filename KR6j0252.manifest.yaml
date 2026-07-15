@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0252/v1
 canonical_location: https://kanripo.org/bkk/KR6j0252/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 聖觀自在菩薩功德讚
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0252_000.yaml, hash: 'sha256:bc60bf645f122e1fe9a889cf36edfe309d5246d2a29c8d2508e46794cb27acb7'}
-  - {seq: 1, filename: KR6j0252_001.yaml, hash: 'sha256:94959c570fa5c6d27fbaa090f2485dda527410a9dddc552ad120ef79012204a0'}
+  - {seq: 1, filename: KR6j0252_001.yaml, hash: 'sha256:0e520e11b7d342bb2b539b0ffc2ac9ade553bf2e1c3ba9c2109d516aacfe2505'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0252_000.markers.yaml, hash: 'sha256:af73d7d071ba79e953c56bcdb36ca8e281e0aa2782b80b82d1edccfaad75e1d5'}
-  - {seq: 1, role: markers, filename: assets/KR6j0252_001.markers.yaml, hash: 'sha256:6c613878e997f732d1b90c530897fa1525b6a3ab11c9379bbca3810a024f47e2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0252_001.markers.yaml, hash: 'sha256:ac094de866eef822e88922533df3b099761cd593e703c6328561800184604a7a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 聖觀自在菩薩功德讚
   type: juan
   level: 1
-hash: sha256:d34e67c1760d4d81d3ad4c44cd46b1e05787bc292ca98318154cc400afba3964
+hash: sha256:5586c12e2721fc57c67e893a0afff0f72aa06d68e12c33fb3131d61f7073461f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
